@@ -5,7 +5,7 @@
  * [ ] Size support
  */
 
-import type { Maybe } from "../maybe/Maybe";
+import type { Maybe } from "../maybe";
 
 const $next: unique symbol = Symbol("next");
 const $prev: unique symbol = Symbol("prev");

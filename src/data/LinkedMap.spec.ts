@@ -1,5 +1,5 @@
 import { expect, test } from "bun:test";
-import { LinkedMap, linkedMapFromIterable } from "./data-containers";
+import { LinkedMap, linkedMapFromIterable } from ".";
 
 type Entry = { key: string; value: number };
 

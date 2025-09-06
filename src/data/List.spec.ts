@@ -1,6 +1,6 @@
 import { expect, test } from "bun:test";
-import { listFromIterable, List, ListNode } from "./data-containers";
-import { nonNull } from "../maybe/Maybe";
+import { listFromIterable, List, ListNode } from ".";
+import { nonNull } from "../maybe";
 
 test("insertEnd adds items to the end", () => {
   const listInstance = new List();
