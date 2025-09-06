@@ -1,6 +1,5 @@
-import { ListNode, List } from "../data";
+import { List } from "../data";
 import type { Maybe } from "../maybe";
-import { Publisher } from "../publisher";
 import type { Wildcard } from "../wildcard";
 
 type Rule<T, I extends T> = {
